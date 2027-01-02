@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T04:28:13.019336",
+  "generated_at": "2027-01-02T03:57:05.081940",
   "horizon_days": 21,
   "stocks": [
     {
-      "symbol": "NSE:ASTRAL",
+      "symbol": "NSE:CUMMINSIND",
       "timeframe": "stockdata_D",
-      "last_close": 1221.3,
+      "last_close": 4251.4,
       "last_date": "2026-12-18T09:15:00",
       "confluence_score": 2,
       "methods_hit": [
@@ -13,217 +13,19 @@
         "gann"
       ],
       "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-04",
-          "method": "fibonacci",
-          "days_ahead": 3.2
-        },
-        {
-          "date": "2027-01-16",
-          "method": "gann",
-          "days_ahead": 15.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:BHEL",
-      "timeframe": "stockdata_D",
-      "last_close": 454.75,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 2,
-      "methods_hit": [
-        "fibonacci",
-        "gann"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "gann",
-          "days_ahead": 0.2
-        },
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-05",
           "method": "fibonacci",
-          "days_ahead": 4.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:BPCL",
-      "timeframe": "stockdata_D",
-      "last_close": 297.2,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 2,
-      "methods_hit": [
-        "fibonacci",
-        "gann"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-08",
-          "method": "gann",
-          "days_ahead": 7.2
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fibonacci",
-          "days_ahead": 7.2
-        },
-        {
-          "date": "2027-01-13",
-          "method": "fibonacci",
-          "days_ahead": 12.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:GVT&D",
-      "timeframe": "stockdata_D",
-      "last_close": 4237.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 2,
-      "methods_hit": [
-        "fibonacci",
-        "gann"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-07",
-          "method": "fibonacci",
-          "days_ahead": 6.2
-        },
-        {
-          "date": "2027-01-16",
-          "method": "gann",
-          "days_ahead": 15.2
-        },
-        {
-          "date": "2027-01-16",
-          "method": "fibonacci",
-          "days_ahead": 15.2
-        },
-        {
-          "date": "2027-01-21",
-          "method": "fibonacci",
-          "days_ahead": 20.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:INDIGO",
-      "timeframe": "stockdata_D",
-      "last_close": 5582.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 2,
-      "methods_hit": [
-        "fibonacci",
-        "gann"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fibonacci",
-          "days_ahead": 7.2
-        },
-        {
-          "date": "2027-01-13",
-          "method": "fibonacci",
-          "days_ahead": 12.2
-        },
-        {
-          "date": "2027-01-21",
-          "method": "gann",
-          "days_ahead": 20.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:IOC",
-      "timeframe": "stockdata_D",
-      "last_close": 145.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 2,
-      "methods_hit": [
-        "fibonacci",
-        "gann"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-04",
-          "method": "fibonacci",
           "days_ahead": 3.2
         },
         {
-          "date": "2027-01-08",
+          "date": "2027-01-22",
           "method": "gann",
-          "days_ahead": 7.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:MARICO",
-      "timeframe": "stockdata_D",
-      "last_close": 972.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 2,
-      "methods_hit": [
-        "fibonacci",
-        "gann"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-07",
-          "method": "fibonacci",
-          "days_ahead": 6.2
-        },
-        {
-          "date": "2027-01-16",
-          "method": "fibonacci",
-          "days_ahead": 15.2
-        },
-        {
-          "date": "2027-01-21",
-          "method": "gann",
-          "days_ahead": 20.2
-        },
-        {
-          "date": "2027-01-21",
-          "method": "fibonacci",
           "days_ahead": 20.2
         }
       ]
@@ -242,22 +44,22 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "fibonacci",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         },
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -275,22 +77,22 @@
         {
           "date": "2027-01-02",
           "method": "gann",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-20",
           "method": "fibonacci",
-          "days_ahead": 19.2
+          "days_ahead": 18.2
         }
       ]
     },
@@ -308,22 +110,22 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-12",
           "method": "fibonacci",
-          "days_ahead": 11.2
+          "days_ahead": 10.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         },
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -341,22 +143,22 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-07",
           "method": "fibonacci",
-          "days_ahead": 6.2
+          "days_ahead": 5.2
         },
         {
           "date": "2027-01-16",
           "method": "fibonacci",
-          "days_ahead": 15.2
+          "days_ahead": 14.2
         },
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -374,17 +176,17 @@
         {
           "date": "2027-01-03",
           "method": "fibonacci",
-          "days_ahead": 2.2
+          "days_ahead": 1.2
         },
         {
           "date": "2027-01-08",
           "method": "gann",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         },
         {
           "date": "2027-01-08",
           "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         }
       ]
     },
@@ -402,22 +204,96 @@
         {
           "date": "2027-01-03",
           "method": "fibonacci",
-          "days_ahead": 2.2
+          "days_ahead": 1.2
         },
         {
           "date": "2027-01-12",
           "method": "fibonacci",
-          "days_ahead": 11.2
+          "days_ahead": 10.2
         },
         {
           "date": "2027-01-17",
           "method": "fibonacci",
-          "days_ahead": 16.2
+          "days_ahead": 15.2
         },
         {
           "date": "2027-01-21",
           "method": "gann",
+          "days_ahead": 19.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:TORNTPHARM",
+      "timeframe": "stockdata_D",
+      "last_close": 5264.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 2,
+      "methods_hit": [
+        "fibonacci",
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-03",
+          "method": "fibonacci",
+          "days_ahead": 1.2
+        },
+        {
+          "date": "2027-01-08",
+          "method": "fibonacci",
+          "days_ahead": 6.2
+        },
+        {
+          "date": "2027-01-22",
+          "method": "gann",
           "days_ahead": 20.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:ANGELONE",
+      "timeframe": "stockdata_D",
+      "last_close": 402.7,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 2,
+      "methods_hit": [
+        "fibonacci",
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-04",
+          "method": "fibonacci",
+          "days_ahead": 2.2
+        },
+        {
+          "date": "2027-01-22",
+          "method": "gann",
+          "days_ahead": 20.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:ASTRAL",
+      "timeframe": "stockdata_D",
+      "last_close": 1221.3,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 2,
+      "methods_hit": [
+        "fibonacci",
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-04",
+          "method": "fibonacci",
+          "days_ahead": 2.2
+        },
+        {
+          "date": "2027-01-16",
+          "method": "gann",
+          "days_ahead": 14.2
         }
       ]
     },
@@ -435,17 +311,40 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-08",
           "method": "gann",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:IOC",
+      "timeframe": "stockdata_D",
+      "last_close": 145.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 2,
+      "methods_hit": [
+        "fibonacci",
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-04",
+          "method": "fibonacci",
+          "days_ahead": 2.2
+        },
+        {
+          "date": "2027-01-08",
+          "method": "gann",
+          "days_ahead": 6.2
         }
       ]
     },
@@ -463,22 +362,22 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-10",
           "method": "fibonacci",
-          "days_ahead": 9.2
+          "days_ahead": 8.2
         },
         {
           "date": "2027-01-20",
           "method": "gann",
-          "days_ahead": 19.2
+          "days_ahead": 18.2
         },
         {
           "date": "2027-01-20",
           "method": "fibonacci",
-          "days_ahead": 19.2
+          "days_ahead": 18.2
         }
       ]
     },
@@ -496,12 +395,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -519,17 +418,17 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -547,17 +446,17 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "gann",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -575,12 +474,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -598,12 +497,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -621,17 +520,17 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -649,12 +548,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -672,12 +571,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -695,12 +594,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -718,12 +617,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -741,12 +640,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -764,12 +663,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -787,12 +686,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -810,17 +709,17 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -838,17 +737,17 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -866,12 +765,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -889,12 +788,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -912,12 +811,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -935,12 +834,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -958,12 +857,12 @@
         {
           "date": "2027-01-04",
           "method": "gann",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -981,12 +880,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -1004,12 +903,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -1027,12 +926,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -1050,17 +949,17 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -1078,12 +977,12 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -1101,17 +1000,17 @@
         {
           "date": "2027-01-06",
           "method": "fibonacci",
-          "days_ahead": 5.2
+          "days_ahead": 4.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "gann",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         }
       ]
     },
@@ -1129,17 +1028,139 @@
         {
           "date": "2027-01-06",
           "method": "gann",
-          "days_ahead": 5.2
+          "days_ahead": 4.2
         },
         {
           "date": "2027-01-06",
           "method": "fibonacci",
-          "days_ahead": 5.2
+          "days_ahead": 4.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:GVT&D",
+      "timeframe": "stockdata_D",
+      "last_close": 4237.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 2,
+      "methods_hit": [
+        "fibonacci",
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-07",
+          "method": "fibonacci",
+          "days_ahead": 5.2
+        },
+        {
+          "date": "2027-01-16",
+          "method": "gann",
+          "days_ahead": 14.2
+        },
+        {
+          "date": "2027-01-16",
+          "method": "fibonacci",
+          "days_ahead": 14.2
+        },
+        {
+          "date": "2027-01-21",
+          "method": "fibonacci",
+          "days_ahead": 19.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:MARICO",
+      "timeframe": "stockdata_D",
+      "last_close": 972.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 2,
+      "methods_hit": [
+        "fibonacci",
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-07",
+          "method": "fibonacci",
+          "days_ahead": 5.2
+        },
+        {
+          "date": "2027-01-16",
+          "method": "fibonacci",
+          "days_ahead": 14.2
+        },
+        {
+          "date": "2027-01-21",
+          "method": "gann",
+          "days_ahead": 19.2
+        },
+        {
+          "date": "2027-01-21",
+          "method": "fibonacci",
+          "days_ahead": 19.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:BPCL",
+      "timeframe": "stockdata_D",
+      "last_close": 297.2,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 2,
+      "methods_hit": [
+        "fibonacci",
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "gann",
+          "days_ahead": 6.2
+        },
+        {
+          "date": "2027-01-08",
+          "method": "fibonacci",
+          "days_ahead": 6.2
+        },
+        {
+          "date": "2027-01-13",
+          "method": "fibonacci",
+          "days_ahead": 11.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:INDIGO",
+      "timeframe": "stockdata_D",
+      "last_close": 5582.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 2,
+      "methods_hit": [
+        "fibonacci",
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fibonacci",
+          "days_ahead": 6.2
+        },
+        {
+          "date": "2027-01-13",
+          "method": "fibonacci",
+          "days_ahead": 11.2
+        },
+        {
+          "date": "2027-01-21",
+          "method": "gann",
+          "days_ahead": 19.2
         }
       ]
     },
@@ -1157,17 +1178,17 @@
         {
           "date": "2027-01-08",
           "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         },
         {
           "date": "2027-01-13",
           "method": "fibonacci",
-          "days_ahead": 12.2
+          "days_ahead": 11.2
         },
         {
           "date": "2027-01-19",
           "method": "gann",
-          "days_ahead": 18.2
+          "days_ahead": 17.2
         }
       ]
     },
@@ -1185,12 +1206,12 @@
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "gann",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         }
       ]
     },
@@ -1208,1099 +1229,35 @@
         {
           "date": "2027-01-15",
           "method": "fibonacci",
-          "days_ahead": 14.2
+          "days_ahead": 13.2
         },
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
     {
-      "symbol": "NSE:BAJAJHLDNG",
-      "timeframe": "stockdata_15",
-      "last_close": 11850.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:BHEL",
-      "timeframe": "stockdata_15",
-      "last_close": 456.8,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:BOSCHLTD",
-      "timeframe": "stockdata_15",
-      "last_close": 58875.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fft",
-          "days_ahead": 7.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:DRREDDY",
-      "timeframe": "stockdata_15",
-      "last_close": 1381.7,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fft",
-          "days_ahead": 7.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:FEDERALBNK",
-      "timeframe": "stockdata_15",
-      "last_close": 343.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:GODREJCP",
-      "timeframe": "stockdata_15",
-      "last_close": 880.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:GVT&D",
-      "timeframe": "stockdata_15",
-      "last_close": 4270.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:HAL",
-      "timeframe": "stockdata_15",
-      "last_close": 5542.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:JUBLFOOD",
-      "timeframe": "stockdata_15",
-      "last_close": 436.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fft",
-          "days_ahead": 7.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:KOTAKBANK",
-      "timeframe": "stockdata_15",
-      "last_close": 523.95,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fft",
-          "days_ahead": 7.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:MARICO",
-      "timeframe": "stockdata_15",
-      "last_close": 963.05,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:MOTILALOFS",
-      "timeframe": "stockdata_15",
-      "last_close": 1314.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fft",
-          "days_ahead": 7.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:PFC",
-      "timeframe": "stockdata_15",
-      "last_close": 313.8,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fft",
-          "days_ahead": 7.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:PHOENIXLTD",
-      "timeframe": "stockdata_15",
-      "last_close": 2263.1,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fft",
-          "days_ahead": 7.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:POWERINDIA",
-      "timeframe": "stockdata_15",
-      "last_close": 32010.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:RECLTD",
-      "timeframe": "stockdata_15",
-      "last_close": 284.4,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fft",
-          "days_ahead": 7.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:TCS",
-      "timeframe": "stockdata_15",
-      "last_close": 2511.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fft",
-          "days_ahead": 7.3
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:ADANIENT",
-      "timeframe": "stockdata_1H",
-      "last_close": 2398.6,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:ADANIPORTS",
-      "timeframe": "stockdata_1H",
-      "last_close": 1839.5,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:AMBER",
-      "timeframe": "stockdata_1H",
-      "last_close": 6555.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:ASHOKLEY",
-      "timeframe": "stockdata_1H",
-      "last_close": 147.6,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:AXISBANK",
-      "timeframe": "stockdata_1H",
-      "last_close": 1412.3,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:BAJFINANCE",
-      "timeframe": "stockdata_1H",
-      "last_close": 1087.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:CNXFINANCE",
-      "timeframe": "stockdata_1H",
-      "last_close": 28764.8,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:DIXON",
-      "timeframe": "stockdata_1H",
-      "last_close": 12729.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:GMRAIRPORT",
-      "timeframe": "stockdata_1H",
-      "last_close": 92.4,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:ICICIBANK",
-      "timeframe": "stockdata_1H",
-      "last_close": 1642.5,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:IEX",
-      "timeframe": "stockdata_1H",
-      "last_close": 109.75,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:INDUSINDBK",
-      "timeframe": "stockdata_1H",
-      "last_close": 995.2,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:MOTHERSON",
-      "timeframe": "stockdata_1H",
-      "last_close": 167.11,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:MPHASIS",
-      "timeframe": "stockdata_1H",
-      "last_close": 2436.1,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:NAM_INDIA",
-      "timeframe": "stockdata_1H",
-      "last_close": 1003.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:PERSISTENT",
-      "timeframe": "stockdata_1H",
-      "last_close": 6299.0,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fft",
-          "days_ahead": 0.3
-        },
-        {
-          "date": "2027-01-15",
-          "method": "fft",
-          "days_ahead": 14.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:ANGELONE",
+      "symbol": "NSE:WAAREEENER",
       "timeframe": "stockdata_D",
-      "last_close": 402.7,
+      "last_close": 2119.0,
       "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
+      "confluence_score": 2,
       "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-04",
-          "method": "fibonacci",
-          "days_ahead": 3.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:BANKBARODA",
-      "timeframe": "stockdata_D",
-      "last_close": 303.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:CHOLAFIN",
-      "timeframe": "stockdata_D",
-      "last_close": 1760.6,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-04",
-          "method": "fibonacci",
-          "days_ahead": 3.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:CIPLA",
-      "timeframe": "stockdata_D",
-      "last_close": 1589.5,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
+        "fft",
         "gann"
       ],
       "upcoming_dates": [
         {
-          "date": "2027-01-01",
-          "method": "gann",
-          "days_ahead": 0.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:COLPAL",
-      "timeframe": "stockdata_D",
-      "last_close": 1715.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-07",
-          "method": "fibonacci",
-          "days_ahead": 6.2
-        },
-        {
           "date": "2027-01-16",
-          "method": "fibonacci",
-          "days_ahead": 15.2
+          "method": "gann",
+          "days_ahead": 14.2
         },
         {
-          "date": "2027-01-21",
-          "method": "fibonacci",
+          "date": "2027-01-22",
+          "method": "fft",
           "days_ahead": 20.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:DMART",
-      "timeframe": "stockdata_D",
-      "last_close": 3553.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:HYUNDAI",
-      "timeframe": "stockdata_D",
-      "last_close": 1876.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "gann"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "gann",
-          "days_ahead": 0.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:IDFCFIRSTB",
-      "timeframe": "stockdata_D",
-      "last_close": 81.47,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-04",
-          "method": "fibonacci",
-          "days_ahead": 3.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:IREDA",
-      "timeframe": "stockdata_D",
-      "last_close": 113.43,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fibonacci",
-          "days_ahead": 7.2
-        },
-        {
-          "date": "2027-01-13",
-          "method": "fibonacci",
-          "days_ahead": 12.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:JSWSTEEL",
-      "timeframe": "stockdata_D",
-      "last_close": 1325.4,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:KFINTECH",
-      "timeframe": "stockdata_D",
-      "last_close": 1015.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fibonacci",
-          "days_ahead": 7.2
-        },
-        {
-          "date": "2027-01-13",
-          "method": "fibonacci",
-          "days_ahead": 12.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:LAURUSLABS",
-      "timeframe": "stockdata_D",
-      "last_close": 2719.7,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-07",
-          "method": "fibonacci",
-          "days_ahead": 6.2
-        },
-        {
-          "date": "2027-01-16",
-          "method": "fibonacci",
-          "days_ahead": 15.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:LODHA",
-      "timeframe": "stockdata_D",
-      "last_close": 1230.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-09",
-          "method": "fibonacci",
-          "days_ahead": 8.2
-        },
-        {
-          "date": "2027-01-14",
-          "method": "fibonacci",
-          "days_ahead": 13.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:PAGEIND",
-      "timeframe": "stockdata_D",
-      "last_close": 30255.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-04",
-          "method": "fibonacci",
-          "days_ahead": 3.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:PIDILITIND",
-      "timeframe": "stockdata_D",
-      "last_close": 1602.3,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-04",
-          "method": "fibonacci",
-          "days_ahead": 3.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:POWERINDIA",
-      "timeframe": "stockdata_D",
-      "last_close": 32000.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-09",
-          "method": "fibonacci",
-          "days_ahead": 8.2
-        },
-        {
-          "date": "2027-01-14",
-          "method": "fibonacci",
-          "days_ahead": 13.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:RELIANCE",
-      "timeframe": "stockdata_D",
-      "last_close": 1246.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
-        },
-        {
-          "date": "2027-01-12",
-          "method": "fibonacci",
-          "days_ahead": 11.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:TMPV",
-      "timeframe": "stockdata_D",
-      "last_close": 257.1,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-01",
-          "method": "fibonacci",
-          "days_ahead": 0.2
         }
       ]
     },
@@ -2317,12 +1274,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2339,12 +1296,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2361,12 +1318,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2383,12 +1340,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2405,12 +1362,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2427,12 +1384,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2449,12 +1406,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2471,12 +1428,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2493,12 +1450,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2515,12 +1472,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2537,12 +1494,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2559,34 +1516,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:JIOFIN",
-      "timeframe": "stockdata_1H",
-      "last_close": 210.23,
-      "last_date": "2026-12-18T15:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fft"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-02",
-          "method": "fft",
-          "days_ahead": 0.9
-        },
-        {
-          "date": "2027-01-09",
-          "method": "fft",
-          "days_ahead": 8.2
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2603,12 +1538,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2625,12 +1560,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2647,12 +1582,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2669,12 +1604,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2691,12 +1626,12 @@
         {
           "date": "2027-01-02",
           "method": "fft",
-          "days_ahead": 1.6
+          "days_ahead": 0.6
         },
         {
           "date": "2027-01-17",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
         }
       ]
     },
@@ -2713,17 +1648,17 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "fibonacci",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         }
       ]
     },
@@ -2740,17 +1675,17 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "fibonacci",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         }
       ]
     },
@@ -2767,17 +1702,17 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "fibonacci",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         }
       ]
     },
@@ -2794,17 +1729,17 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "fibonacci",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         }
       ]
     },
@@ -2821,17 +1756,39 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "fibonacci",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:BHEL",
+      "timeframe": "stockdata_D",
+      "last_close": 454.75,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-02",
+          "method": "fibonacci",
+          "days_ahead": 0.2
+        },
+        {
+          "date": "2027-01-05",
+          "method": "fibonacci",
+          "days_ahead": 3.2
         }
       ]
     },
@@ -2848,34 +1805,12 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-07",
           "method": "fibonacci",
-          "days_ahead": 6.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:CUMMINSIND",
-      "timeframe": "stockdata_D",
-      "last_close": 4251.4,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-02",
-          "method": "fibonacci",
-          "days_ahead": 1.2
-        },
-        {
-          "date": "2027-01-05",
-          "method": "fibonacci",
-          "days_ahead": 4.2
+          "days_ahead": 5.2
         }
       ]
     },
@@ -2892,17 +1827,22 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-08",
           "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         },
         {
           "date": "2027-01-17",
           "method": "fibonacci",
-          "days_ahead": 16.2
+          "days_ahead": 15.2
+        },
+        {
+          "date": "2027-01-22",
+          "method": "fibonacci",
+          "days_ahead": 20.2
         }
       ]
     },
@@ -2919,12 +1859,12 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-10",
           "method": "fibonacci",
-          "days_ahead": 9.2
+          "days_ahead": 8.2
         }
       ]
     },
@@ -2941,17 +1881,22 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-08",
           "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         },
         {
           "date": "2027-01-17",
           "method": "fibonacci",
-          "days_ahead": 16.2
+          "days_ahead": 15.2
+        },
+        {
+          "date": "2027-01-22",
+          "method": "fibonacci",
+          "days_ahead": 20.2
         }
       ]
     },
@@ -2968,17 +1913,17 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "fibonacci",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         }
       ]
     },
@@ -2995,17 +1940,17 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "fibonacci",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         }
       ]
     },
@@ -3022,12 +1967,12 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-07",
           "method": "fibonacci",
-          "days_ahead": 6.2
+          "days_ahead": 5.2
         }
       ]
     },
@@ -3044,17 +1989,17 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-14",
           "method": "fibonacci",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         }
       ]
     },
@@ -3071,12 +2016,12 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-05",
           "method": "fibonacci",
-          "days_ahead": 4.2
+          "days_ahead": 3.2
         }
       ]
     },
@@ -3093,17 +2038,22 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-08",
           "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         },
         {
           "date": "2027-01-17",
           "method": "fibonacci",
-          "days_ahead": 16.2
+          "days_ahead": 15.2
+        },
+        {
+          "date": "2027-01-22",
+          "method": "fibonacci",
+          "days_ahead": 20.2
         }
       ]
     },
@@ -3120,17 +2070,22 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-08",
           "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         },
         {
           "date": "2027-01-17",
           "method": "fibonacci",
-          "days_ahead": 16.2
+          "days_ahead": 15.2
+        },
+        {
+          "date": "2027-01-22",
+          "method": "fibonacci",
+          "days_ahead": 20.2
         }
       ]
     },
@@ -3147,12 +2102,12 @@
         {
           "date": "2027-01-02",
           "method": "fibonacci",
-          "days_ahead": 1.2
+          "days_ahead": 0.2
         },
         {
           "date": "2027-01-05",
           "method": "fibonacci",
-          "days_ahead": 4.2
+          "days_ahead": 3.2
         }
       ]
     },
@@ -3169,7 +2124,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3186,7 +2141,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3203,7 +2158,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3220,7 +2175,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3237,7 +2192,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3254,7 +2209,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3271,7 +2226,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3288,7 +2243,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3305,7 +2260,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3322,7 +2277,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3339,7 +2294,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3356,7 +2311,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3373,7 +2328,7 @@
         {
           "date": "2027-01-03",
           "method": "fft",
-          "days_ahead": 2.1
+          "days_ahead": 1.1
         }
       ]
     },
@@ -3390,17 +2345,17 @@
         {
           "date": "2027-01-03",
           "method": "fibonacci",
-          "days_ahead": 2.2
+          "days_ahead": 1.2
         },
         {
           "date": "2027-01-13",
           "method": "fibonacci",
-          "days_ahead": 12.2
+          "days_ahead": 11.2
         },
         {
           "date": "2027-01-19",
           "method": "fibonacci",
-          "days_ahead": 18.2
+          "days_ahead": 17.2
         }
       ]
     },
@@ -3417,12 +2372,12 @@
         {
           "date": "2027-01-03",
           "method": "fibonacci",
-          "days_ahead": 2.2
+          "days_ahead": 1.2
         },
         {
           "date": "2027-01-08",
           "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         }
       ]
     },
@@ -3439,17 +2394,17 @@
         {
           "date": "2027-01-03",
           "method": "fibonacci",
-          "days_ahead": 2.2
+          "days_ahead": 1.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -3466,7 +2421,7 @@
         {
           "date": "2027-01-03",
           "method": "gann",
-          "days_ahead": 2.2
+          "days_ahead": 1.2
         }
       ]
     },
@@ -3483,7 +2438,7 @@
         {
           "date": "2027-01-03",
           "method": "fibonacci",
-          "days_ahead": 2.2
+          "days_ahead": 1.2
         }
       ]
     },
@@ -3500,7 +2455,7 @@
         {
           "date": "2027-01-03",
           "method": "fibonacci",
-          "days_ahead": 2.2
+          "days_ahead": 1.2
         }
       ]
     },
@@ -3517,29 +2472,7 @@
         {
           "date": "2027-01-03",
           "method": "fibonacci",
-          "days_ahead": 2.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:TORNTPHARM",
-      "timeframe": "stockdata_D",
-      "last_close": 5264.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "fibonacci"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-03",
-          "method": "fibonacci",
-          "days_ahead": 2.2
-        },
-        {
-          "date": "2027-01-08",
-          "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 1.2
         }
       ]
     },
@@ -3556,7 +2489,7 @@
         {
           "date": "2027-01-03",
           "method": "gann",
-          "days_ahead": 2.2
+          "days_ahead": 1.2
         }
       ]
     },
@@ -3573,7 +2506,7 @@
         {
           "date": "2027-01-03",
           "method": "fibonacci",
-          "days_ahead": 2.2
+          "days_ahead": 1.2
         }
       ]
     },
@@ -3590,12 +2523,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-12",
           "method": "fft",
-          "days_ahead": 11.4
+          "days_ahead": 10.5
         }
       ]
     },
@@ -3612,12 +2545,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-12",
           "method": "fft",
-          "days_ahead": 11.4
+          "days_ahead": 10.5
         }
       ]
     },
@@ -3634,12 +2567,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-12",
           "method": "fft",
-          "days_ahead": 11.4
+          "days_ahead": 10.5
         }
       ]
     },
@@ -3656,12 +2589,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-12",
           "method": "fft",
-          "days_ahead": 11.4
+          "days_ahead": 10.5
         }
       ]
     },
@@ -3678,12 +2611,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-12",
           "method": "fft",
-          "days_ahead": 11.4
+          "days_ahead": 10.5
         }
       ]
     },
@@ -3700,7 +2633,7 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.7
+          "days_ahead": 2.7
         }
       ]
     },
@@ -3717,12 +2650,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -3739,12 +2672,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -3761,12 +2694,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -3783,12 +2716,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -3805,12 +2738,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.3
+          "days_ahead": 2.3
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -3827,12 +2760,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -3849,12 +2782,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -3871,12 +2804,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -3893,12 +2826,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-12",
           "method": "fft",
-          "days_ahead": 11.4
+          "days_ahead": 10.5
         }
       ]
     },
@@ -3915,12 +2848,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -3937,12 +2870,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -3959,12 +2892,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -3981,12 +2914,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -4003,12 +2936,12 @@
         {
           "date": "2027-01-04",
           "method": "fft",
-          "days_ahead": 3.1
+          "days_ahead": 2.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -4025,17 +2958,17 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-10",
           "method": "fibonacci",
-          "days_ahead": 9.2
+          "days_ahead": 8.2
         },
         {
           "date": "2027-01-20",
           "method": "fibonacci",
-          "days_ahead": 19.2
+          "days_ahead": 18.2
         }
       ]
     },
@@ -4052,17 +2985,51 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         },
         {
           "date": "2027-01-17",
           "method": "fibonacci",
-          "days_ahead": 16.2
+          "days_ahead": 15.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:CHOLAFIN",
+      "timeframe": "stockdata_D",
+      "last_close": 1760.6,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-04",
+          "method": "fibonacci",
+          "days_ahead": 2.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:IDFCFIRSTB",
+      "timeframe": "stockdata_D",
+      "last_close": 81.47,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-04",
+          "method": "fibonacci",
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4079,17 +3046,17 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-14",
           "method": "fibonacci",
-          "days_ahead": 13.2
+          "days_ahead": 12.2
         },
         {
           "date": "2027-01-20",
           "method": "fibonacci",
-          "days_ahead": 19.2
+          "days_ahead": 18.2
         }
       ]
     },
@@ -4106,7 +3073,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4123,17 +3090,51 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-13",
           "method": "fibonacci",
-          "days_ahead": 12.2
+          "days_ahead": 11.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:PAGEIND",
+      "timeframe": "stockdata_D",
+      "last_close": 30255.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-04",
+          "method": "fibonacci",
+          "days_ahead": 2.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:PIDILITIND",
+      "timeframe": "stockdata_D",
+      "last_close": 1602.3,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-04",
+          "method": "fibonacci",
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4150,12 +3151,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -4172,7 +3173,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4189,7 +3190,7 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4206,7 +3207,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4223,12 +3224,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4245,12 +3246,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -4267,7 +3268,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4284,12 +3285,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4306,7 +3307,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4323,12 +3324,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4345,7 +3346,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4362,7 +3363,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4379,7 +3380,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4396,12 +3397,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -4418,12 +3419,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -4440,12 +3441,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4462,12 +3463,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4484,7 +3485,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4501,12 +3502,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4523,12 +3524,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4545,7 +3546,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4562,7 +3563,7 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4579,12 +3580,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4601,12 +3602,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4623,7 +3624,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4640,12 +3641,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4662,12 +3663,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4684,12 +3685,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4706,7 +3707,7 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4723,7 +3724,7 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4740,12 +3741,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -4762,12 +3763,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -4784,12 +3785,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -4806,7 +3807,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4823,12 +3824,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4845,12 +3846,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -4867,7 +3868,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4884,12 +3885,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4906,7 +3907,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4923,12 +3924,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4945,12 +3946,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -4967,7 +3968,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -4984,7 +3985,7 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5001,12 +4002,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -5023,7 +4024,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5040,7 +4041,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5057,12 +4058,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5079,7 +4080,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5096,7 +4097,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5113,12 +4114,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5135,7 +4136,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5152,7 +4153,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5169,7 +4170,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5186,12 +4187,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5208,7 +4209,7 @@
         {
           "date": "2027-01-04",
           "method": "stats",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5225,12 +4226,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -5247,7 +4248,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5264,12 +4265,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5286,7 +4287,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5303,7 +4304,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5320,7 +4321,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5337,12 +4338,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5359,7 +4360,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5376,7 +4377,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5393,7 +4394,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5410,7 +4411,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5427,7 +4428,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5444,12 +4445,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -5466,12 +4467,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5488,7 +4489,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5505,12 +4506,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5527,12 +4528,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -5549,7 +4550,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5566,7 +4567,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5583,12 +4584,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5605,7 +4606,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5622,7 +4623,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5639,12 +4640,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5661,7 +4662,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5678,7 +4679,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5695,7 +4696,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5712,12 +4713,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -5734,12 +4735,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5756,7 +4757,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5773,7 +4774,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5790,7 +4791,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5807,7 +4808,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5824,12 +4825,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5846,12 +4847,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -5868,12 +4869,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -5890,7 +4891,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5907,7 +4908,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5924,12 +4925,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5946,12 +4947,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -5968,7 +4969,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -5985,7 +4986,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -6002,12 +5003,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -6024,7 +5025,7 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         }
       ]
     },
@@ -6041,12 +5042,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -6063,12 +5064,12 @@
         {
           "date": "2027-01-04",
           "method": "fibonacci",
-          "days_ahead": 3.2
+          "days_ahead": 2.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -6085,7 +5086,7 @@
         {
           "date": "2027-01-05",
           "method": "fft",
-          "days_ahead": 4.3
+          "days_ahead": 3.3
         }
       ]
     },
@@ -6102,7 +5103,7 @@
         {
           "date": "2027-01-05",
           "method": "fft",
-          "days_ahead": 4.3
+          "days_ahead": 3.3
         }
       ]
     },
@@ -6119,7 +5120,7 @@
         {
           "date": "2027-01-05",
           "method": "fft",
-          "days_ahead": 4.3
+          "days_ahead": 3.3
         }
       ]
     },
@@ -6136,7 +5137,7 @@
         {
           "date": "2027-01-05",
           "method": "fft",
-          "days_ahead": 4.3
+          "days_ahead": 3.3
         }
       ]
     },
@@ -6153,7 +5154,7 @@
         {
           "date": "2027-01-05",
           "method": "fft",
-          "days_ahead": 4.3
+          "days_ahead": 3.3
         }
       ]
     },
@@ -6170,7 +5171,7 @@
         {
           "date": "2027-01-05",
           "method": "fft",
-          "days_ahead": 4.3
+          "days_ahead": 3.3
         }
       ]
     },
@@ -6187,12 +5188,12 @@
         {
           "date": "2027-01-05",
           "method": "fibonacci",
-          "days_ahead": 4.2
+          "days_ahead": 3.2
         },
         {
           "date": "2027-01-08",
           "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         }
       ]
     },
@@ -6209,7 +5210,7 @@
         {
           "date": "2027-01-05",
           "method": "gann",
-          "days_ahead": 4.2
+          "days_ahead": 3.2
         }
       ]
     },
@@ -6226,7 +5227,7 @@
         {
           "date": "2027-01-05",
           "method": "gann",
-          "days_ahead": 4.2
+          "days_ahead": 3.2
         }
       ]
     },
@@ -6243,12 +5244,12 @@
         {
           "date": "2027-01-05",
           "method": "fibonacci",
-          "days_ahead": 4.2
+          "days_ahead": 3.2
         },
         {
           "date": "2027-01-08",
           "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         }
       ]
     },
@@ -6265,12 +5266,12 @@
         {
           "date": "2027-01-05",
           "method": "fibonacci",
-          "days_ahead": 4.2
+          "days_ahead": 3.2
         },
         {
           "date": "2027-01-08",
           "method": "fibonacci",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         }
       ]
     },
@@ -6287,12 +5288,12 @@
         {
           "date": "2027-01-05",
           "method": "fibonacci",
-          "days_ahead": 4.2
+          "days_ahead": 3.2
         },
         {
           "date": "2027-01-15",
           "method": "fibonacci",
-          "days_ahead": 14.2
+          "days_ahead": 13.2
         }
       ]
     },
@@ -6309,7 +5310,7 @@
         {
           "date": "2027-01-05",
           "method": "gann",
-          "days_ahead": 4.2
+          "days_ahead": 3.2
         }
       ]
     },
@@ -6326,17 +5327,17 @@
         {
           "date": "2027-01-05",
           "method": "fibonacci",
-          "days_ahead": 4.2
+          "days_ahead": 3.2
         },
         {
           "date": "2027-01-13",
           "method": "fibonacci",
-          "days_ahead": 12.2
+          "days_ahead": 11.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -6353,7 +5354,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6370,7 +5371,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6387,7 +5388,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6404,7 +5405,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6421,7 +5422,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6438,7 +5439,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6455,7 +5456,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6472,7 +5473,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6489,7 +5490,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6506,7 +5507,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6523,7 +5524,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6540,7 +5541,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6557,7 +5558,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6574,7 +5575,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6591,7 +5592,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6608,7 +5609,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6625,7 +5626,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6642,7 +5643,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6659,7 +5660,7 @@
         {
           "date": "2027-01-06",
           "method": "fft",
-          "days_ahead": 4.9
+          "days_ahead": 4.0
         }
       ]
     },
@@ -6676,12 +5677,12 @@
         {
           "date": "2027-01-06",
           "method": "fibonacci",
-          "days_ahead": 5.2
+          "days_ahead": 4.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         }
       ]
     },
@@ -6698,12 +5699,12 @@
         {
           "date": "2027-01-06",
           "method": "fibonacci",
-          "days_ahead": 5.2
+          "days_ahead": 4.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         }
       ]
     },
@@ -6720,7 +5721,7 @@
         {
           "date": "2027-01-06",
           "method": "gann",
-          "days_ahead": 5.2
+          "days_ahead": 4.2
         }
       ]
     },
@@ -6737,12 +5738,12 @@
         {
           "date": "2027-01-06",
           "method": "fibonacci",
-          "days_ahead": 5.2
+          "days_ahead": 4.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         }
       ]
     },
@@ -6759,12 +5760,12 @@
         {
           "date": "2027-01-06",
           "method": "fibonacci",
-          "days_ahead": 5.2
+          "days_ahead": 4.2
         },
         {
           "date": "2027-01-09",
           "method": "fibonacci",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
         }
       ]
     },
@@ -6781,7 +5782,7 @@
         {
           "date": "2027-01-06",
           "method": "gann",
-          "days_ahead": 5.2
+          "days_ahead": 4.2
         }
       ]
     },
@@ -6798,7 +5799,7 @@
         {
           "date": "2027-01-06",
           "method": "gann",
-          "days_ahead": 5.2
+          "days_ahead": 4.2
         }
       ]
     },
@@ -6815,12 +5816,39 @@
         {
           "date": "2027-01-07",
           "method": "fft",
-          "days_ahead": 6.7
+          "days_ahead": 5.7
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 16.8
+          "days_ahead": 15.8
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:COLPAL",
+      "timeframe": "stockdata_D",
+      "last_close": 1715.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-07",
+          "method": "fibonacci",
+          "days_ahead": 5.2
+        },
+        {
+          "date": "2027-01-16",
+          "method": "fibonacci",
+          "days_ahead": 14.2
+        },
+        {
+          "date": "2027-01-21",
+          "method": "fibonacci",
+          "days_ahead": 19.2
         }
       ]
     },
@@ -6837,12 +5865,12 @@
         {
           "date": "2027-01-07",
           "method": "fibonacci",
-          "days_ahead": 6.2
+          "days_ahead": 5.2
         },
         {
           "date": "2027-01-21",
           "method": "fibonacci",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -6859,7 +5887,29 @@
         {
           "date": "2027-01-07",
           "method": "gann",
-          "days_ahead": 6.2
+          "days_ahead": 5.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:LAURUSLABS",
+      "timeframe": "stockdata_D",
+      "last_close": 2719.7,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-07",
+          "method": "fibonacci",
+          "days_ahead": 5.2
+        },
+        {
+          "date": "2027-01-16",
+          "method": "fibonacci",
+          "days_ahead": 14.2
         }
       ]
     },
@@ -6876,12 +5926,12 @@
         {
           "date": "2027-01-07",
           "method": "fibonacci",
-          "days_ahead": 6.2
+          "days_ahead": 5.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -6898,7 +5948,160 @@
         {
           "date": "2027-01-07",
           "method": "gann",
-          "days_ahead": 6.2
+          "days_ahead": 5.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:BOSCHLTD",
+      "timeframe": "stockdata_15",
+      "last_close": 58875.0,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fft",
+          "days_ahead": 6.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:DRREDDY",
+      "timeframe": "stockdata_15",
+      "last_close": 1381.7,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fft",
+          "days_ahead": 6.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:JUBLFOOD",
+      "timeframe": "stockdata_15",
+      "last_close": 436.0,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fft",
+          "days_ahead": 6.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:KOTAKBANK",
+      "timeframe": "stockdata_15",
+      "last_close": 523.95,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fft",
+          "days_ahead": 6.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:MOTILALOFS",
+      "timeframe": "stockdata_15",
+      "last_close": 1314.0,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fft",
+          "days_ahead": 6.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:PFC",
+      "timeframe": "stockdata_15",
+      "last_close": 313.8,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fft",
+          "days_ahead": 6.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:PHOENIXLTD",
+      "timeframe": "stockdata_15",
+      "last_close": 2263.1,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fft",
+          "days_ahead": 6.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:RECLTD",
+      "timeframe": "stockdata_15",
+      "last_close": 284.4,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fft",
+          "days_ahead": 6.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:TCS",
+      "timeframe": "stockdata_15",
+      "last_close": 2511.0,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fft",
+          "days_ahead": 6.3
         }
       ]
     },
@@ -6915,12 +6118,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -6937,12 +6140,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -6959,12 +6162,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -6981,7 +6184,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -6998,12 +6201,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -7020,7 +6223,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7037,12 +6240,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -7059,12 +6262,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -7081,12 +6284,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -7103,7 +6306,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7120,7 +6323,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7137,7 +6340,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7154,7 +6357,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7171,7 +6374,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7188,7 +6391,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7205,7 +6408,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7222,12 +6425,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -7244,12 +6447,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -7266,7 +6469,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7283,7 +6486,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7300,7 +6503,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7317,7 +6520,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7334,7 +6537,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7351,7 +6554,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7368,7 +6571,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7385,7 +6588,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7402,7 +6605,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7419,12 +6622,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -7441,7 +6644,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7458,12 +6661,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -7480,12 +6683,12 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         },
         {
           "date": "2027-01-18",
           "method": "fft",
-          "days_ahead": 17.7
+          "days_ahead": 16.7
         }
       ]
     },
@@ -7502,7 +6705,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7519,7 +6722,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7536,7 +6739,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7553,7 +6756,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7570,7 +6773,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7587,7 +6790,7 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
         }
       ]
     },
@@ -7604,7 +6807,51 @@
         {
           "date": "2027-01-08",
           "method": "fft",
-          "days_ahead": 7.3
+          "days_ahead": 6.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:IREDA",
+      "timeframe": "stockdata_D",
+      "last_close": 113.43,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fibonacci",
+          "days_ahead": 6.2
+        },
+        {
+          "date": "2027-01-13",
+          "method": "fibonacci",
+          "days_ahead": 11.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:KFINTECH",
+      "timeframe": "stockdata_D",
+      "last_close": 1015.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-08",
+          "method": "fibonacci",
+          "days_ahead": 6.2
+        },
+        {
+          "date": "2027-01-13",
+          "method": "fibonacci",
+          "days_ahead": 11.2
         }
       ]
     },
@@ -7621,7 +6868,7 @@
         {
           "date": "2027-01-08",
           "method": "gann",
-          "days_ahead": 7.2
+          "days_ahead": 6.2
         }
       ]
     },
@@ -7638,12 +6885,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7660,12 +6907,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7682,12 +6929,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7704,12 +6951,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7726,12 +6973,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7748,12 +6995,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7770,12 +7017,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7792,12 +7039,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7814,12 +7061,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7836,12 +7083,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7858,12 +7105,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7880,12 +7127,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7902,12 +7149,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7924,12 +7171,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7946,12 +7193,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7968,12 +7215,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -7990,12 +7237,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8012,12 +7259,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8034,12 +7281,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8056,12 +7303,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8078,12 +7325,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8100,12 +7347,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8122,12 +7369,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8144,12 +7391,29 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:JIOFIN",
+      "timeframe": "stockdata_1H",
+      "last_close": 210.23,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-09",
+          "method": "fft",
+          "days_ahead": 7.2
         }
       ]
     },
@@ -8166,12 +7430,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8188,12 +7452,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8210,12 +7474,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8232,12 +7496,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8254,12 +7518,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8276,12 +7540,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8298,12 +7562,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8320,12 +7584,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8342,12 +7606,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8364,12 +7628,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8386,12 +7650,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8408,12 +7672,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8430,12 +7694,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8452,12 +7716,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8474,12 +7738,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8496,12 +7760,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8518,12 +7782,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8540,12 +7804,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8562,12 +7826,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8584,12 +7848,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.7
+          "days_ahead": 7.7
         },
         {
           "date": "2027-01-21",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -8606,12 +7870,12 @@
         {
           "date": "2027-01-09",
           "method": "fft",
-          "days_ahead": 8.0
+          "days_ahead": 7.1
         },
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 18.8
+          "days_ahead": 17.8
         }
       ]
     },
@@ -8628,7 +7892,51 @@
         {
           "date": "2027-01-09",
           "method": "gann",
-          "days_ahead": 8.2
+          "days_ahead": 7.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:LODHA",
+      "timeframe": "stockdata_D",
+      "last_close": 1230.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-09",
+          "method": "fibonacci",
+          "days_ahead": 7.2
+        },
+        {
+          "date": "2027-01-14",
+          "method": "fibonacci",
+          "days_ahead": 12.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:POWERINDIA",
+      "timeframe": "stockdata_D",
+      "last_close": 32000.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-09",
+          "method": "fibonacci",
+          "days_ahead": 7.2
+        },
+        {
+          "date": "2027-01-14",
+          "method": "fibonacci",
+          "days_ahead": 12.2
         }
       ]
     },
@@ -8645,7 +7953,7 @@
         {
           "date": "2027-01-10",
           "method": "gann",
-          "days_ahead": 9.2
+          "days_ahead": 8.2
         }
       ]
     },
@@ -8662,7 +7970,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8679,7 +7987,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8696,7 +8004,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8713,7 +8021,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8730,7 +8038,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8747,7 +8055,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8764,7 +8072,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8781,7 +8089,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8798,7 +8106,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8815,7 +8123,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8832,7 +8140,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8849,7 +8157,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8866,7 +8174,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8883,7 +8191,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8900,7 +8208,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8917,7 +8225,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8934,7 +8242,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8951,7 +8259,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8968,7 +8276,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -8985,7 +8293,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9002,7 +8310,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9019,7 +8327,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9036,7 +8344,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9053,7 +8361,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9070,7 +8378,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9087,7 +8395,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9104,7 +8412,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9121,7 +8429,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9138,7 +8446,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9155,7 +8463,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9172,7 +8480,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9189,7 +8497,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9206,7 +8514,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.3
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9223,7 +8531,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9240,7 +8548,12 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 9.9
+          "days_ahead": 9.0
+        },
+        {
+          "date": "2027-01-22",
+          "method": "fft",
+          "days_ahead": 20.7
         }
       ]
     },
@@ -9257,7 +8570,7 @@
         {
           "date": "2027-01-11",
           "method": "fft",
-          "days_ahead": 10.2
+          "days_ahead": 9.3
         }
       ]
     },
@@ -9274,12 +8587,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-17",
           "method": "fibonacci",
-          "days_ahead": 16.2
+          "days_ahead": 15.2
         }
       ]
     },
@@ -9296,12 +8609,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -9318,7 +8631,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9335,7 +8648,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9352,12 +8665,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -9374,12 +8687,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -9396,7 +8709,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9413,7 +8726,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9430,7 +8743,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9447,12 +8760,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -9469,7 +8782,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9486,7 +8799,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9503,7 +8816,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9520,7 +8833,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9537,7 +8850,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9554,7 +8867,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9571,7 +8884,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9588,7 +8901,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9605,7 +8918,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9622,7 +8935,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9639,7 +8952,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9656,7 +8969,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9673,7 +8986,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9690,7 +9003,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9707,12 +9020,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -9729,7 +9042,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9746,7 +9059,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9763,7 +9076,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9780,7 +9093,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9797,7 +9110,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9814,7 +9127,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9831,12 +9144,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -9853,7 +9166,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9870,12 +9183,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -9892,12 +9205,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -9914,12 +9227,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -9936,12 +9249,12 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         },
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -9958,7 +9271,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9975,7 +9288,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -9992,7 +9305,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -10009,7 +9322,7 @@
         {
           "date": "2027-01-11",
           "method": "fibonacci",
-          "days_ahead": 10.2
+          "days_ahead": 9.2
         }
       ]
     },
@@ -10026,7 +9339,24 @@
         {
           "date": "2027-01-12",
           "method": "fft",
-          "days_ahead": 11.0
+          "days_ahead": 10.1
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:RELIANCE",
+      "timeframe": "stockdata_D",
+      "last_close": 1246.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fibonacci"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-12",
+          "method": "fibonacci",
+          "days_ahead": 10.2
         }
       ]
     },
@@ -10043,7 +9373,7 @@
         {
           "date": "2027-01-12",
           "method": "gann",
-          "days_ahead": 11.2
+          "days_ahead": 10.2
         }
       ]
     },
@@ -10060,7 +9390,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10077,7 +9407,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10094,7 +9424,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10111,7 +9441,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10128,7 +9458,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10145,7 +9475,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10162,7 +9492,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10179,7 +9509,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10196,7 +9526,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10213,7 +9543,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10230,7 +9560,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10247,7 +9577,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10264,7 +9594,7 @@
         {
           "date": "2027-01-13",
           "method": "fft",
-          "days_ahead": 12.1
+          "days_ahead": 11.1
         }
       ]
     },
@@ -10281,7 +9611,7 @@
         {
           "date": "2027-01-13",
           "method": "gann",
-          "days_ahead": 12.2
+          "days_ahead": 11.2
         }
       ]
     },
@@ -10298,7 +9628,75 @@
         {
           "date": "2027-01-13",
           "method": "gann",
-          "days_ahead": 12.2
+          "days_ahead": 11.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:ADANIENT",
+      "timeframe": "stockdata_1H",
+      "last_close": 2398.6,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:ADANIPORTS",
+      "timeframe": "stockdata_1H",
+      "last_close": 1839.5,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:AMBER",
+      "timeframe": "stockdata_1H",
+      "last_close": 6555.0,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:ASHOKLEY",
+      "timeframe": "stockdata_1H",
+      "last_close": 147.6,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
         }
       ]
     },
@@ -10315,7 +9713,126 @@
         {
           "date": "2027-01-15",
           "method": "fft",
-          "days_ahead": 14.2
+          "days_ahead": 13.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:AXISBANK",
+      "timeframe": "stockdata_1H",
+      "last_close": 1412.3,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:BAJFINANCE",
+      "timeframe": "stockdata_1H",
+      "last_close": 1087.0,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:CNXFINANCE",
+      "timeframe": "stockdata_1H",
+      "last_close": 28764.8,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:DIXON",
+      "timeframe": "stockdata_1H",
+      "last_close": 12729.0,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:GMRAIRPORT",
+      "timeframe": "stockdata_1H",
+      "last_close": 92.4,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:ICICIBANK",
+      "timeframe": "stockdata_1H",
+      "last_close": 1642.5,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:IEX",
+      "timeframe": "stockdata_1H",
+      "last_close": 109.75,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
         }
       ]
     },
@@ -10332,7 +9849,92 @@
         {
           "date": "2027-01-15",
           "method": "fft",
-          "days_ahead": 14.2
+          "days_ahead": 13.3
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:INDUSINDBK",
+      "timeframe": "stockdata_1H",
+      "last_close": 995.2,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:MOTHERSON",
+      "timeframe": "stockdata_1H",
+      "last_close": 167.11,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:MPHASIS",
+      "timeframe": "stockdata_1H",
+      "last_close": 2436.1,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:NAM_INDIA",
+      "timeframe": "stockdata_1H",
+      "last_close": 1003.0,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:PERSISTENT",
+      "timeframe": "stockdata_1H",
+      "last_close": 6299.0,
+      "last_date": "2026-12-18T15:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "fft"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-15",
+          "method": "fft",
+          "days_ahead": 13.2
         }
       ]
     },
@@ -10349,7 +9951,7 @@
         {
           "date": "2027-01-15",
           "method": "fft",
-          "days_ahead": 14.2
+          "days_ahead": 13.3
         }
       ]
     },
@@ -10366,7 +9968,7 @@
         {
           "date": "2027-01-15",
           "method": "fft",
-          "days_ahead": 14.2
+          "days_ahead": 13.3
         }
       ]
     },
@@ -10383,7 +9985,7 @@
         {
           "date": "2027-01-15",
           "method": "fft",
-          "days_ahead": 14.2
+          "days_ahead": 13.3
         }
       ]
     },
@@ -10400,7 +10002,7 @@
         {
           "date": "2027-01-15",
           "method": "fft",
-          "days_ahead": 14.2
+          "days_ahead": 13.3
         }
       ]
     },
@@ -10417,7 +10019,7 @@
         {
           "date": "2027-01-16",
           "method": "gann",
-          "days_ahead": 15.2
+          "days_ahead": 14.2
         }
       ]
     },
@@ -10434,24 +10036,7 @@
         {
           "date": "2027-01-16",
           "method": "gann",
-          "days_ahead": 15.2
-        }
-      ]
-    },
-    {
-      "symbol": "NSE:WAAREEENER",
-      "timeframe": "stockdata_D",
-      "last_close": 2119.0,
-      "last_date": "2026-12-18T09:15:00",
-      "confluence_score": 1,
-      "methods_hit": [
-        "gann"
-      ],
-      "upcoming_dates": [
-        {
-          "date": "2027-01-16",
-          "method": "gann",
-          "days_ahead": 15.2
+          "days_ahead": 14.2
         }
       ]
     },
@@ -10468,7 +10053,7 @@
         {
           "date": "2027-01-18",
           "method": "gann",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -10485,7 +10070,7 @@
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -10502,7 +10087,7 @@
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -10519,7 +10104,7 @@
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -10536,7 +10121,7 @@
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -10553,7 +10138,7 @@
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -10570,7 +10155,7 @@
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -10587,7 +10172,7 @@
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -10604,7 +10189,7 @@
         {
           "date": "2027-01-18",
           "method": "fibonacci",
-          "days_ahead": 17.2
+          "days_ahead": 16.2
         }
       ]
     },
@@ -10621,7 +10206,7 @@
         {
           "date": "2027-01-19",
           "method": "gann",
-          "days_ahead": 18.2
+          "days_ahead": 17.2
         }
       ]
     },
@@ -10638,7 +10223,7 @@
         {
           "date": "2027-01-19",
           "method": "gann",
-          "days_ahead": 18.2
+          "days_ahead": 17.2
         }
       ]
     },
@@ -10655,7 +10240,7 @@
         {
           "date": "2027-01-19",
           "method": "gann",
-          "days_ahead": 18.2
+          "days_ahead": 17.2
         }
       ]
     },
@@ -10672,7 +10257,7 @@
         {
           "date": "2027-01-19",
           "method": "gann",
-          "days_ahead": 18.2
+          "days_ahead": 17.2
         }
       ]
     },
@@ -10689,7 +10274,7 @@
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -10706,7 +10291,7 @@
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -10723,7 +10308,7 @@
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -10740,7 +10325,7 @@
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -10757,7 +10342,7 @@
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -10774,7 +10359,7 @@
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -10791,7 +10376,7 @@
         {
           "date": "2027-01-20",
           "method": "fft",
-          "days_ahead": 19.8
+          "days_ahead": 18.8
         }
       ]
     },
@@ -10808,7 +10393,7 @@
         {
           "date": "2027-01-20",
           "method": "gann",
-          "days_ahead": 19.2
+          "days_ahead": 18.2
         }
       ]
     },
@@ -10825,7 +10410,7 @@
         {
           "date": "2027-01-20",
           "method": "gann",
-          "days_ahead": 19.2
+          "days_ahead": 18.2
         }
       ]
     },
@@ -10842,7 +10427,7 @@
         {
           "date": "2027-01-20",
           "method": "gann",
-          "days_ahead": 19.2
+          "days_ahead": 18.2
         }
       ]
     },
@@ -10859,7 +10444,7 @@
         {
           "date": "2027-01-20",
           "method": "gann",
-          "days_ahead": 19.2
+          "days_ahead": 18.2
         }
       ]
     },
@@ -10876,7 +10461,7 @@
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -10893,7 +10478,7 @@
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -10910,7 +10495,7 @@
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -10927,7 +10512,7 @@
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -10944,7 +10529,7 @@
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -10961,7 +10546,7 @@
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -10978,7 +10563,7 @@
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -10995,7 +10580,7 @@
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -11012,7 +10597,7 @@
         {
           "date": "2027-01-21",
           "method": "gann",
-          "days_ahead": 20.2
+          "days_ahead": 19.2
         }
       ]
     },
@@ -11028,6 +10613,57 @@
       "upcoming_dates": [
         {
           "date": "2027-01-21",
+          "method": "gann",
+          "days_ahead": 19.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:AMBER",
+      "timeframe": "stockdata_D",
+      "last_close": 6515.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-22",
+          "method": "gann",
+          "days_ahead": 20.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:CGPOWER",
+      "timeframe": "stockdata_D",
+      "last_close": 802.0,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-22",
+          "method": "gann",
+          "days_ahead": 20.2
+        }
+      ]
+    },
+    {
+      "symbol": "NSE:NUVAMA",
+      "timeframe": "stockdata_D",
+      "last_close": 1781.2,
+      "last_date": "2026-12-18T09:15:00",
+      "confluence_score": 1,
+      "methods_hit": [
+        "gann"
+      ],
+      "upcoming_dates": [
+        {
+          "date": "2027-01-22",
           "method": "gann",
           "days_ahead": 20.2
         }
