@@ -1,4 +1,6 @@
-pandas
+pandas>=2.2,<3.0
+numpy
 pytz
-tradingview-datafeed
-
+requests
+websocket-client
+git+https://github.com/rongardF/tvdatafeed.git
